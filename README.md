@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0412-fizz-buzz) |
 | [0070-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0070-climbing-stairs) |
 | [1903-largest-odd-number-in-string](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1903-largest-odd-number-in-string) |
+| [0509-fibonacci-number](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0342-power-of-four) |
+| [0509-fibonacci-number](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0509-fibonacci-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0264-ugly-number-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0264-ugly-number-ii) |
 | [0070-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -170,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0509-fibonacci-number) |
 ## Stack
 |  |
 | ------- |
