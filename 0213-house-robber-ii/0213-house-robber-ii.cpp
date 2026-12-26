@@ -3,15 +3,17 @@ public:
 
 int helper(vector<int>&nums,int str,int end){
     int n=nums.size();
-    vector<int>dp(n-1);
 
-    dp[0]=nums[str];
-    dp[1]=max(nums[str],nums[str+1]);
+    int prev1=nums[str];
+    int prev2=max(nums[str],nums[str+1]);
+    int result=prev2;
 
     for(int i=str+2,j=2; i<=end; i++, j++){
-        dp[j]=max(dp[j-1],dp[j-2]+nums[i]);
+        result=max(prev2,prev1+nums[i]);
+        prev1=prev2;
+        prev2=result;
     }
-    return dp[n-2];
+    return result;
 }
 
     int rob(vector<int>& nums) {
