@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0088-merge-sorted-array](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0088-merge-sorted-array) |
 | [0031-next-permutation](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0031-next-permutation) |
+| [0198-house-robber](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0198-house-robber) |
 ## Enumeration
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0264-ugly-number-ii) |
 | [0070-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0509-fibonacci-number) |
+| [0198-house-robber](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0198-house-robber) |
 ## Greedy
 |  |
 | ------- |
