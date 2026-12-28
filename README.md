@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0746-min-cost-climbing-stairs) |
+| [1710-maximum-units-on-a-truck](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1710-maximum-units-on-a-truck) |
 ## Enumeration
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0680-valid-palindrome-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0680-valid-palindrome-ii) |
 | [1903-largest-odd-number-in-string](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1903-largest-odd-number-in-string) |
+| [1710-maximum-units-on-a-truck](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1710-maximum-units-on-a-truck) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0075-sort-colors) |
 | [0628-maximum-product-of-three-numbers](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0088-merge-sorted-array](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0088-merge-sorted-array) |
+| [1710-maximum-units-on-a-truck](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1710-maximum-units-on-a-truck) |
 ## Two Pointers
 |  |
 | ------- |
