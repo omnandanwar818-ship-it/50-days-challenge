@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1710-maximum-units-on-a-truck](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1710-maximum-units-on-a-truck) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
 | [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
+| [0983-minimum-cost-for-tickets](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0983-minimum-cost-for-tickets) |
 ## Enumeration
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0746-min-cost-climbing-stairs) |
 | [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
+| [0983-minimum-cost-for-tickets](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0983-minimum-cost-for-tickets) |
 ## Greedy
 |  |
 | ------- |
