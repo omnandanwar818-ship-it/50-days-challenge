@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0746-min-cost-climbing-stairs) |
 | [1710-maximum-units-on-a-truck](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/1710-maximum-units-on-a-truck) |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/2279-maximum-bags-with-full-capacity-of-rocks) |
+| [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
 ## Enumeration
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0746-min-cost-climbing-stairs) |
+| [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
 ## Greedy
 |  |
 | ------- |
@@ -194,4 +196,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0567-permutation-in-string) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/omnandanwar818-ship-it/50-days-challenge/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
